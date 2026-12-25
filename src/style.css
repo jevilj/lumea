@@ -7,3 +7,6 @@
 
 /* Mobile hero readability */
 @media(max-width:760px){.hero-image{background-image:linear-gradient(0deg,#f8f1e7 0%,#f8f1e7 30%,#f8f1e7ed 48%,#f8f1e788 65%,transparent 88%),url('/hero.png')}.hero h1{color:#30251e}.hero h1 em{color:#795039}.hero p,.hero-note{color:#49382d}.hero .eyebrow{color:#765039}.hero .eyebrow span{background:#765039}}
+
+/* Keep the small hero tagline legible over the mobile photograph. */
+@media(max-width:760px){.hero .eyebrow{display:inline-flex;max-width:100%;width:fit-content;padding:7px 10px;border-radius:4px;background:#faf4eb;color:#503323;font-weight:700;letter-spacing:.12em;line-height:1.5}.hero .eyebrow span{background:#765039;flex-shrink:0}}
