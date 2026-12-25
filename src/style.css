@@ -4,3 +4,6 @@
 
 /* Fixed mobile navigation with reserved layout space. */
 @media(max-width:760px){html{background:#faf8f4;scroll-padding-top:calc(69px + env(safe-area-inset-top,0px));overscroll-behavior-y:none}body{padding-top:calc(69px + env(safe-area-inset-top,0px));background:#faf8f4}.header{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px);background:#faf8f4;backdrop-filter:none;-webkit-backdrop-filter:none}.navlinks{top:calc(68px + env(safe-area-inset-top,0px))}}
+
+/* Mobile hero readability */
+@media(max-width:760px){.hero-image{background-image:linear-gradient(0deg,#f8f1e7 0%,#f8f1e7 30%,#f8f1e7ed 48%,#f8f1e788 65%,transparent 88%),url('/hero.png')}.hero h1{color:#30251e}.hero h1 em{color:#795039}.hero p,.hero-note{color:#49382d}.hero .eyebrow{color:#765039}.hero .eyebrow span{background:#765039}}
