@@ -8,5 +8,5 @@
 /* Mobile hero readability */
 @media(max-width:760px){.hero-image{background-image:linear-gradient(0deg,#f8f1e7 0%,#f8f1e7 30%,#f8f1e7ed 48%,#f8f1e788 65%,transparent 88%),url('/hero.png')}.hero h1{color:#30251e}.hero h1 em{color:#795039}.hero p,.hero-note{color:#49382d}.hero .eyebrow{color:#765039}.hero .eyebrow span{background:#765039}}
 
-/* Mobile tagline without a separate background. */
-@media(max-width:760px){.hero .eyebrow{color:#39251b;font-weight:700;letter-spacing:.12em;text-shadow:0 0 8px #f8f1e7,0 0 3px #f8f1e7}.hero .eyebrow span{background:#503323;flex-shrink:0}}
+/* Refined mobile hero tagline */
+@media(max-width:760px){.hero .eyebrow{font-family:Georgia,'Times New Roman',serif;font-size:15px;font-weight:400;letter-spacing:.025em;text-transform:none;color:#76533e;line-height:1.4;text-shadow:0 1px 5px #f8f1e7}.hero .eyebrow span{width:20px;background:#96745b;flex-shrink:0}}
